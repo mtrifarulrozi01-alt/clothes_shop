@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Detail Produk — clothes_shop</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link href="css/style.css" rel="stylesheet" />
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-toko sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">clothes_<span>shop</span></a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navUtama" aria-controls="navUtama" aria-expanded="false" aria-label="Buka menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navUtama">
+        <ul class="navbar-nav mx-auto gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="index.html#koleksi">Koleksi (80)</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#keunggulan">Keunggulan</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#tentang">Tentang</a></li>
+        </ul>
+        <a class="btn btn-keranjang" href="keranjang.html">
+          <i class="bi-bag"></i>
+          <span>Keranjang</span>
+          <span class="badge-jumlah" data-badge-keranjang>0</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="py-4 py-lg-5">
+    <div class="container">
+      <nav aria-label="breadcrumb" class="mb-4">
+        <ol class="breadcrumb small mb-0">
+          <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none text-muted">Beranda</a></li>
+          <li class="breadcrumb-item"><a href="index.html#koleksi" class="text-decoration-none text-muted">Koleksi</a></li>
+          <li class="breadcrumb-item active" aria-current="page" id="remah-nama">Memuat...</li>
+        </ol>
+      </nav>
+
+      <div id="detail-produk"></div>
+
+      <section class="mt-5 pt-4 border-top">
+        <div class="row g-4">
+          <div class="col-lg-5">
+            <div class="kotak-ringkasan">
+              <h2 class="h6 fw-bold mb-3"><i class="bi-chat-square-quote me-1"></i>Tulis Ulasan Produk</h2>
+              <form id="form-ulasan" class="d-grid gap-3">
+                <div>
+                  <label for="ulasan-nama" class="form-label small fw-semibold">Nama Kamu *</label>
+                  <input type="text" class="form-control form-control-sm" id="ulasan-nama" required placeholder="Contoh: Raka" />
+                </div>
+                <div>
+                  <label for="ulasan-rating" class="form-label small fw-semibold">Rating *</label>
+                  <select class="form-select form-select-sm" id="ulasan-rating">
+                    <option value="5">5 ★ — Sangat Bagus & Nyaman</option>
+                    <option value="4">4 ★ — Bagus Sesuai Deskripsi</option>
+                    <option value="3">3 ★ — Cukup Baik</option>
+                    <option value="2">2 ★ — Kurang Pas</option>
+                    <option value="1">1 ★ — Perlu Perbaikan</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="ulasan-komentar" class="form-label small fw-semibold">Komentar *</label>
+                  <textarea class="form-control form-control-sm" id="ulasan-komentar" rows="2" required placeholder="Bagikan pendapat soal bahan, ukuran, atau warna..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-toko btn-sm">Simpan Ulasan ke Database</button>
+              </form>
+            </div>
+          </div>
+          <div class="col-lg-7">
+            <h2 class="h6 fw-bold mb-3">Ulasan Pembeli Tersimpan</h2>
+            <div id="daftar-ulasan" class="d-grid gap-2"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mt-5 pt-4 border-top">
+        <h2 class="h5 fw-bold mb-4">Produk Lainnya di clothes_shop</h2>
+        <div id="grid-terkait" class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer-toko">
+    <div class="container">
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 small">
+        <span>© <span id="tahun">2026</span> clothes_shop</span>
+        <a href="index.html#koleksi" class="text-decoration-none">Kembali ke katalog</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>.
+</html>

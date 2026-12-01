@@ -1,0 +1,2190 @@
+{
+  "meta": {
+    "namaDb": "clothes_shop_db_v4",
+    "versi": 4,
+    "dibuatPada": "2026-12-01T22:11:00+07:00"
+  },
+  "produk": [
+    {
+      "id": 1,
+      "sku": "CS-001",
+      "brand": "AeroCraft",
+      "nama": "AeroCraft — Kemeja Linen Lengan Panjang",
+      "tipe": "Baju",
+      "kat": "Pria",
+      "harga": 189000,
+      "coret": 239000,
+      "stok": 2,
+      "bahan": "55% Linen, 45% Katun",
+      "gambar": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Hitam",
+          "hex": "#1c1c1c"
+        },
+        {
+          "nama": "Krem",
+          "hex": "#e6dcc8"
+        },
+        {
+          "nama": "Sage",
+          "hex": "#7c9486"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "sku": "CS-002",
+      "brand": "Alder & Co",
+      "nama": "Alder & Co — Kaos Katun Heavyweight",
+      "tipe": "Baju",
+      "kat": "Unisex",
+      "harga": 124000,
+      "coret": 150000,
+      "stok": 6,
+      "bahan": "100% Katun Combed 20s",
+      "gambar": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Navy",
+          "hex": "#233247"
+        },
+        {
+          "nama": "Putih",
+          "hex": "#f6f5f0"
+        },
+        {
+          "nama": "Khaki",
+          "hex": "#c7b293"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "sku": "CS-003",
+      "brand": "Atlas Thread",
+      "nama": "Atlas Thread — Blus Katun Kerah Rebah",
+      "tipe": "Baju",
+      "kat": "Wanita",
+      "harga": 175000,
+      "coret": 209000,
+      "stok": 10,
+      "bahan": "Katun Poplin Adem",
+      "gambar": "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Zaitun",
+          "hex": "#5a6346"
+        },
+        {
+          "nama": "Cokelat",
+          "hex": "#6e4f3a"
+        },
+        {
+          "nama": "Abu Tua",
+          "hex": "#3b3e42"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "sku": "CS-004",
+      "brand": "Aura Loom",
+      "nama": "Aura Loom — Celana Chino Potongan Lurus",
+      "tipe": "Celana",
+      "kat": "Pria",
+      "harga": 244000,
+      "coret": 284000,
+      "stok": 14,
+      "bahan": "Katun Twill Stretch",
+      "gambar": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Terracotta",
+          "hex": "#b5654d"
+        },
+        {
+          "nama": "Ivory",
+          "hex": "#f3efe6"
+        },
+        {
+          "nama": "Slate",
+          "hex": "#4d6475"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "sku": "CS-005",
+      "brand": "Banyan Wear",
+      "nama": "Banyan Wear — Kardigan Rajut Ringan",
+      "tipe": "Baju",
+      "kat": "Wanita",
+      "harga": 235000,
+      "coret": 285000,
+      "stok": 18,
+      "bahan": "Benang Rajut Ringan",
+      "gambar": "https://images.unsplash.com/photo-1516762689617-e1cffcef479d?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Hitam",
+          "hex": "#1c1c1c"
+        },
+        {
+          "nama": "Krem",
+          "hex": "#e6dcc8"
+        },
+        {
+          "nama": "Sage",
+          "hex": "#7c9486"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "sku": "CS-006",
+      "brand": "Beacon Knit",
+      "nama": "Beacon Knit — Jaket Overshirt Kanvas",
+      "tipe": "Baju",
+      "kat": "Unisex",
+      "harga": 300000,
+      "coret": 340000,
+      "stok": 3,
+      "bahan": "Kanvas Katun",
+      "gambar": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Navy",
+          "hex": "#233247"
+        },
+        {
+          "nama": "Putih",
+          "hex": "#f6f5f0"
+        },
+        {
+          "nama": "Khaki",
+          "hex": "#c7b293"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "sku": "CS-007",
+      "brand": "Birch Goods",
+      "nama": "Birch Goods — Celana Kulot Lipit Jatuh",
+      "tipe": "Celana",
+      "kat": "Wanita",
+      "harga": 185000,
+      "coret": 225000,
+      "stok": 7,
+      "bahan": "Kain Jatuh Lembut",
+      "gambar": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Zaitun",
+          "hex": "#5a6346"
+        },
+        {
+          "nama": "Cokelat",
+          "hex": "#6e4f3a"
+        },
+        {
+          "nama": "Abu Tua",
+          "hex": "#3b3e42"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "sku": "CS-008",
+      "brand": "Breeze Linen",
+      "nama": "Breeze Linen — Kaos Polo Rajut Harian",
+      "tipe": "Baju",
+      "kat": "Pria",
+      "harga": 164000,
+      "coret": 194000,
+      "stok": 11,
+      "bahan": "Katun Rajut Pique",
+      "gambar": "https://images.unsplash.com/photo-1562157873-818bc0726f68?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Terracotta",
+          "hex": "#b5654d"
+        },
+        {
+          "nama": "Ivory",
+          "hex": "#f3efe6"
+        },
+        {
+          "nama": "Slate",
+          "hex": "#4d6475"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "sku": "CS-009",
+      "brand": "Canyon Denim",
+      "nama": "Canyon Denim — Kemeja Oxford Kerah Kancing",
+      "tipe": "Baju",
+      "kat": "Pria",
+      "harga": 209000,
+      "coret": 255000,
+      "stok": 15,
+      "bahan": "Katun Oxford Tebal",
+      "gambar": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Hitam",
+          "hex": "#1c1c1c"
+        },
+        {
+          "nama": "Krem",
+          "hex": "#e6dcc8"
+        },
+        {
+          "nama": "Sage",
+          "hex": "#7c9486"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "sku": "CS-010",
+      "brand": "Cedar & Pine",
+      "nama": "Cedar & Pine — Hoodie Fleece Oversize",
+      "tipe": "Baju",
+      "kat": "Unisex",
+      "harga": 264000,
+      "coret": 314000,
+      "stok": 19,
+      "bahan": "Cotton Fleece 330gsm",
+      "gambar": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Navy",
+          "hex": "#233247"
+        },
+        {
+          "nama": "Putih",
+          "hex": "#f6f5f0"
+        },
+        {
+          "nama": "Khaki",
+          "hex": "#c7b293"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "sku": "CS-011",
+      "brand": "Coastline",
+      "nama": "Coastline — Tunik Linen Lengan Serut",
+      "tipe": "Baju",
+      "kat": "Wanita",
+      "harga": 199000,
+      "coret": 239000,
+      "stok": 4,
+      "bahan": "Linen Rami Halus",
+      "gambar": "https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Zaitun",
+          "hex": "#5a6346"
+        },
+        {
+          "nama": "Cokelat",
+          "hex": "#6e4f3a"
+        },
+        {
+          "nama": "Abu Tua",
+          "hex": "#3b3e42"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "sku": "CS-012",
+      "brand": "Crestline",
+      "nama": "Crestline — Celana Kargo Saku Samping",
+      "tipe": "Celana",
+      "kat": "Unisex",
+      "harga": 264000,
+      "coret": 314000,
+      "stok": 8,
+      "bahan": "Ripstop Katun Kuat",
+      "gambar": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Terracotta",
+          "hex": "#b5654d"
+        },
+        {
+          "nama": "Ivory",
+          "hex": "#f3efe6"
+        },
+        {
+          "nama": "Slate",
+          "hex": "#4d6475"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "sku": "CS-013",
+      "brand": "Cypress Lab",
+      "nama": "Cypress Lab — Kemeja Flanel Kotak Kasual",
+      "tipe": "Baju",
+      "kat": "Pria",
+      "harga": 175000,
+      "coret": 215000,
+      "stok": 12,
+      "bahan": "Flanel Katun Lembut",
+      "gambar": "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Hitam",
+          "hex": "#1c1c1c"
+        },
+        {
+          "nama": "Krem",
+          "hex": "#e6dcc8"
+        },
+        {
+          "nama": "Sage",
+          "hex": "#7c9486"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "sku": "CS-014",
+      "brand": "Dawn Apparel",
+      "nama": "Dawn Apparel — Kaos Graphic Print Harian",
+      "tipe": "Baju",
+      "kat": "Unisex",
+      "harga": 134000,
+      "coret": 164000,
+      "stok": 16,
+      "bahan": "Katun Combed 24s",
+      "gambar": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Navy",
+          "hex": "#233247"
+        },
+        {
+          "nama": "Putih",
+          "hex": "#f6f5f0"
+        },
+        {
+          "nama": "Khaki",
+          "hex": "#c7b293"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "sku": "CS-015",
+      "brand": "Delta Supply",
+      "nama": "Delta Supply — Celana Bahan Kantor Slim Fit",
+      "tipe": "Celana",
+      "kat": "Pria",
+      "harga": 229000,
+      "coret": 269000,
+      "stok": 20,
+      "bahan": "Poly-Viscose Anti Kusut",
+      "gambar": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Zaitun",
+          "hex": "#5a6346"
+        },
+        {
+          "nama": "Cokelat",
+          "hex": "#6e4f3a"
+        },
+        {
+          "nama": "Abu Tua",
+          "hex": "#3b3e42"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "sku": "CS-016",
+      "brand": "Dune Studio",
+      "nama": "Dune Studio — Celana Jogger Katun Santai",
+      "tipe": "Celana",
+      "kat": "Unisex",
+      "harga": 184000,
+      "coret": 220000,
+      "stok": 5,
+      "bahan": "Baby Terry Adem",
+      "gambar": "https://images.unsplash.com/photo-1578587018452-892bacefd3f2?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Terracotta",
+          "hex": "#b5654d"
+        },
+        {
+          "nama": "Ivory",
+          "hex": "#f3efe6"
+        },
+        {
+          "nama": "Slate",
+          "hex": "#4d6475"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "sku": "CS-017",
+      "brand": "Echo Cotton",
+      "nama": "Echo Cotton — Kemeja Koko Bordir Minimalis",
+      "tipe": "Baju",
+      "kat": "Pria",
+      "harga": 215000,
+      "coret": 255000,
+      "stok": 9,
+      "bahan": "Katun Toyobo",
+      "gambar": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Hitam",
+          "hex": "#1c1c1c"
+        },
+        {
+          "nama": "Krem",
+          "hex": "#e6dcc8"
+        },
+        {
+          "nama": "Sage",
+          "hex": "#7c9486"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "sku": "CS-018",
+      "brand": "Elm & Oak",
+      "nama": "Elm & Oak — Celana Wide Leg Pinggang Karet",
+      "tipe": "Celana",
+      "kat": "Wanita",
+      "harga": 214000,
+      "coret": 254000,
+      "stok": 13,
+      "bahan": "Woven Linen Blend",
+      "gambar": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Navy",
+          "hex": "#233247"
+        },
+        {
+          "nama": "Putih",
+          "hex": "#f6f5f0"
+        },
+        {
+          "nama": "Khaki",
+          "hex": "#c7b293"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "sku": "CS-019",
+      "brand": "Ember Street",
+      "nama": "Ember Street — Jaket Coach Parasut Ringan",
+      "tipe": "Baju",
+      "kat": "Unisex",
+      "harga": 259000,
+      "coret": 309000,
+      "stok": 17,
+      "bahan": "Taslan Windbreaker",
+      "gambar": "https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Zaitun",
+          "hex": "#5a6346"
+        },
+        {
+          "nama": "Cokelat",
+          "hex": "#6e4f3a"
+        },
+        {
+          "nama": "Abu Tua",
+          "hex": "#3b3e42"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "sku": "CS-020",
+      "brand": "Evergreen Co",
+      "nama": "Evergreen Co — Celana Denim Straight Klasik",
+      "tipe": "Celana",
+      "kat": "Unisex",
+      "harga": 250000,
+      "coret": 300000,
+      "stok": 2,
+      "bahan": "Denim 12oz Raw",
+      "gambar": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Terracotta",
+          "hex": "#b5654d"
+        },
+        {
+          "nama": "Ivory",
+          "hex": "#f3efe6"
+        },
+        {
+          "nama": "Slate",
+          "hex": "#4d6475"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "sku": "CS-021",
+      "brand": "Fable Mode",
+      "nama": "Fable Mode — Kemeja Linen Lengan Panjang",
+      "tipe": "Baju",
+      "kat": "Pria",
+      "harga": 199000,
+      "coret": 249000,
+      "stok": 6,
+      "bahan": "55% Linen, 45% Katun",
+      "gambar": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Hitam",
+          "hex": "#1c1c1c"
+        },
+        {
+          "nama": "Krem",
+          "hex": "#e6dcc8"
+        },
+        {
+          "nama": "Sage",
+          "hex": "#7c9486"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "sku": "CS-022",
+      "brand": "Fieldcraft",
+      "nama": "Fieldcraft — Kaos Katun Heavyweight",
+      "tipe": "Baju",
+      "kat": "Unisex",
+      "harga": 134000,
+      "coret": 160000,
+      "stok": 10,
+      "bahan": "100% Katun Combed 20s",
+      "gambar": "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Navy",
+          "hex": "#233247"
+        },
+        {
+          "nama": "Putih",
+          "hex": "#f6f5f0"
+        },
+        {
+          "nama": "Khaki",
+          "hex": "#c7b293"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "sku": "CS-023",
+      "brand": "Fjord Knit",
+      "nama": "Fjord Knit — Blus Katun Kerah Rebah",
+      "tipe": "Baju",
+      "kat": "Wanita",
+      "harga": 185000,
+      "coret": 219000,
+      "stok": 14,
+      "bahan": "Katun Poplin Adem",
+      "gambar": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Zaitun",
+          "hex": "#5a6346"
+        },
+        {
+          "nama": "Cokelat",
+          "hex": "#6e4f3a"
+        },
+        {
+          "nama": "Abu Tua",
+          "hex": "#3b3e42"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "sku": "CS-024",
+      "brand": "Flint & Forge",
+      "nama": "Flint & Forge — Celana Chino Potongan Lurus",
+      "tipe": "Celana",
+      "kat": "Pria",
+      "harga": 254000,
+      "coret": 294000,
+      "stok": 18,
+      "bahan": "Katun Twill Stretch",
+      "gambar": "https://images.unsplash.com/photo-1578587018452-892bacefd3f2?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Terracotta",
+          "hex": "#b5654d"
+        },
+        {
+          "nama": "Ivory",
+          "hex": "#f3efe6"
+        },
+        {
+          "nama": "Slate",
+          "hex": "#4d6475"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "sku": "CS-025",
+      "brand": "Gale Outfitters",
+      "nama": "Gale Outfitters — Kardigan Rajut Ringan",
+      "tipe": "Baju",
+      "kat": "Wanita",
+      "harga": 215000,
+      "coret": 265000,
+      "stok": 3,
+      "bahan": "Benang Rajut Ringan",
+      "gambar": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Hitam",
+          "hex": "#1c1c1c"
+        },
+        {
+          "nama": "Krem",
+          "hex": "#e6dcc8"
+        },
+        {
+          "nama": "Sage",
+          "hex": "#7c9486"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "sku": "CS-026",
+      "brand": "Glade Wear",
+      "nama": "Glade Wear — Jaket Overshirt Kanvas",
+      "tipe": "Baju",
+      "kat": "Unisex",
+      "harga": 280000,
+      "coret": 320000,
+      "stok": 7,
+      "bahan": "Kanvas Katun",
+      "gambar": "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Navy",
+          "hex": "#233247"
+        },
+        {
+          "nama": "Putih",
+          "hex": "#f6f5f0"
+        },
+        {
+          "nama": "Khaki",
+          "hex": "#c7b293"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "sku": "CS-027",
+      "brand": "Harbor Loom",
+      "nama": "Harbor Loom — Celana Kulot Lipit Jatuh",
+      "tipe": "Celana",
+      "kat": "Wanita",
+      "harga": 195000,
+      "coret": 235000,
+      "stok": 11,
+      "bahan": "Kain Jatuh Lembut",
+      "gambar": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Zaitun",
+          "hex": "#5a6346"
+        },
+        {
+          "nama": "Cokelat",
+          "hex": "#6e4f3a"
+        },
+        {
+          "nama": "Abu Tua",
+          "hex": "#3b3e42"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "sku": "CS-028",
+      "brand": "Haven Thread",
+      "nama": "Haven Thread — Kaos Polo Rajut Harian",
+      "tipe": "Baju",
+      "kat": "Pria",
+      "harga": 174000,
+      "coret": 204000,
+      "stok": 15,
+      "bahan": "Katun Rajut Pique",
+      "gambar": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Terracotta",
+          "hex": "#b5654d"
+        },
+        {
+          "nama": "Ivory",
+          "hex": "#f3efe6"
+        },
+        {
+          "nama": "Slate",
+          "hex": "#4d6475"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "sku": "CS-029",
+      "brand": "Horizon Co",
+      "nama": "Horizon Co — Kemeja Oxford Kerah Kancing",
+      "tipe": "Baju",
+      "kat": "Pria",
+      "harga": 219000,
+      "coret": 265000,
+      "stok": 19,
+      "bahan": "Katun Oxford Tebal",
+      "gambar": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Hitam",
+          "hex": "#1c1c1c"
+        },
+        {
+          "nama": "Krem",
+          "hex": "#e6dcc8"
+        },
+        {
+          "nama": "Sage",
+          "hex": "#7c9486"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "sku": "CS-030",
+      "brand": "Ivy & Stone",
+      "nama": "Ivy & Stone — Hoodie Fleece Oversize",
+      "tipe": "Baju",
+      "kat": "Unisex",
+      "harga": 274000,
+      "coret": 324000,
+      "stok": 4,
+      "bahan": "Cotton Fleece 330gsm",
+      "gambar": "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Navy",
+          "hex": "#233247"
+        },
+        {
+          "nama": "Putih",
+          "hex": "#f6f5f0"
+        },
+        {
+          "nama": "Khaki",
+          "hex": "#c7b293"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "sku": "CS-031",
+      "brand": "Juniper Goods",
+      "nama": "Juniper Goods — Tunik Linen Lengan Serut",
+      "tipe": "Baju",
+      "kat": "Wanita",
+      "harga": 179000,
+      "coret": 219000,
+      "stok": 8,
+      "bahan": "Linen Rami Halus",
+      "gambar": "https://images.unsplash.com/photo-1517438476312-10d79c077509?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Zaitun",
+          "hex": "#5a6346"
+        },
+        {
+          "nama": "Cokelat",
+          "hex": "#6e4f3a"
+        },
+        {
+          "nama": "Abu Tua",
+          "hex": "#3b3e42"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "sku": "CS-032",
+      "brand": "Kestrel Lab",
+      "nama": "Kestrel Lab — Celana Kargo Saku Samping",
+      "tipe": "Celana",
+      "kat": "Unisex",
+      "harga": 244000,
+      "coret": 294000,
+      "stok": 12,
+      "bahan": "Ripstop Katun Kuat",
+      "gambar": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Terracotta",
+          "hex": "#b5654d"
+        },
+        {
+          "nama": "Ivory",
+          "hex": "#f3efe6"
+        },
+        {
+          "nama": "Slate",
+          "hex": "#4d6475"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "sku": "CS-033",
+      "brand": "Kinfolk Studio",
+      "nama": "Kinfolk Studio — Kemeja Flanel Kotak Kasual",
+      "tipe": "Baju",
+      "kat": "Pria",
+      "harga": 185000,
+      "coret": 225000,
+      "stok": 16,
+      "bahan": "Flanel Katun Lembut",
+      "gambar": "https://images.unsplash.com/photo-1564257631407-4deb25f9c8e7?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Hitam",
+          "hex": "#1c1c1c"
+        },
+        {
+          "nama": "Krem",
+          "hex": "#e6dcc8"
+        },
+        {
+          "nama": "Sage",
+          "hex": "#7c9486"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "sku": "CS-034",
+      "brand": "Loom & Reed",
+      "nama": "Loom & Reed — Kaos Graphic Print Harian",
+      "tipe": "Baju",
+      "kat": "Unisex",
+      "harga": 144000,
+      "coret": 174000,
+      "stok": 20,
+      "bahan": "Katun Combed 24s",
+      "gambar": "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Navy",
+          "hex": "#233247"
+        },
+        {
+          "nama": "Putih",
+          "hex": "#f6f5f0"
+        },
+        {
+          "nama": "Khaki",
+          "hex": "#c7b293"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "sku": "CS-035",
+      "brand": "Maple Street",
+      "nama": "Maple Street — Celana Bahan Kantor Slim Fit",
+      "tipe": "Celana",
+      "kat": "Pria",
+      "harga": 239000,
+      "coret": 279000,
+      "stok": 5,
+      "bahan": "Poly-Viscose Anti Kusut",
+      "gambar": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Zaitun",
+          "hex": "#5a6346"
+        },
+        {
+          "nama": "Cokelat",
+          "hex": "#6e4f3a"
+        },
+        {
+          "nama": "Abu Tua",
+          "hex": "#3b3e42"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "sku": "CS-036",
+      "brand": "Meadow Co",
+      "nama": "Meadow Co — Celana Jogger Katun Santai",
+      "tipe": "Celana",
+      "kat": "Unisex",
+      "harga": 194000,
+      "coret": 230000,
+      "stok": 9,
+      "bahan": "Baby Terry Adem",
+      "gambar": "https://images.unsplash.com/photo-1516762689617-e1cffcef479d?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Terracotta",
+          "hex": "#b5654d"
+        },
+        {
+          "nama": "Ivory",
+          "hex": "#f3efe6"
+        },
+        {
+          "nama": "Slate",
+          "hex": "#4d6475"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "sku": "CS-037",
+      "brand": "Meridian Wear",
+      "nama": "Meridian Wear — Kemeja Koko Bordir Minimalis",
+      "tipe": "Baju",
+      "kat": "Pria",
+      "harga": 195000,
+      "coret": 235000,
+      "stok": 13,
+      "bahan": "Katun Toyobo",
+      "gambar": "https://images.unsplash.com/photo-1552374196-1ab2a1c593e8?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Hitam",
+          "hex": "#1c1c1c"
+        },
+        {
+          "nama": "Krem",
+          "hex": "#e6dcc8"
+        },
+        {
+          "nama": "Sage",
+          "hex": "#7c9486"
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "sku": "CS-038",
+      "brand": "Mistral Supply",
+      "nama": "Mistral Supply — Celana Wide Leg Pinggang Karet",
+      "tipe": "Celana",
+      "kat": "Wanita",
+      "harga": 194000,
+      "coret": 234000,
+      "stok": 17,
+      "bahan": "Woven Linen Blend",
+      "gambar": "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Navy",
+          "hex": "#233247"
+        },
+        {
+          "nama": "Putih",
+          "hex": "#f6f5f0"
+        },
+        {
+          "nama": "Khaki",
+          "hex": "#c7b293"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "sku": "CS-039",
+      "brand": "Monarch Knit",
+      "nama": "Monarch Knit — Jaket Coach Parasut Ringan",
+      "tipe": "Baju",
+      "kat": "Unisex",
+      "harga": 269000,
+      "coret": 319000,
+      "stok": 2,
+      "bahan": "Taslan Windbreaker",
+      "gambar": "https://images.unsplash.com/photo-1517438476312-10d79c077509?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Zaitun",
+          "hex": "#5a6346"
+        },
+        {
+          "nama": "Cokelat",
+          "hex": "#6e4f3a"
+        },
+        {
+          "nama": "Abu Tua",
+          "hex": "#3b3e42"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "sku": "CS-040",
+      "brand": "Moss & Clay",
+      "nama": "Moss & Clay — Celana Denim Straight Klasik",
+      "tipe": "Celana",
+      "kat": "Unisex",
+      "harga": 260000,
+      "coret": 310000,
+      "stok": 6,
+      "bahan": "Denim 12oz Raw",
+      "gambar": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Terracotta",
+          "hex": "#b5654d"
+        },
+        {
+          "nama": "Ivory",
+          "hex": "#f3efe6"
+        },
+        {
+          "nama": "Slate",
+          "hex": "#4d6475"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "sku": "CS-041",
+      "brand": "Northstar Co",
+      "nama": "Northstar Co — Kemeja Linen Lengan Panjang",
+      "tipe": "Baju",
+      "kat": "Pria",
+      "harga": 209000,
+      "coret": 259000,
+      "stok": 10,
+      "bahan": "55% Linen, 45% Katun",
+      "gambar": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Hitam",
+          "hex": "#1c1c1c"
+        },
+        {
+          "nama": "Krem",
+          "hex": "#e6dcc8"
+        },
+        {
+          "nama": "Sage",
+          "hex": "#7c9486"
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "sku": "CS-042",
+      "brand": "Oasis Thread",
+      "nama": "Oasis Thread — Kaos Katun Heavyweight",
+      "tipe": "Baju",
+      "kat": "Unisex",
+      "harga": 144000,
+      "coret": 170000,
+      "stok": 14,
+      "bahan": "100% Katun Combed 20s",
+      "gambar": "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Navy",
+          "hex": "#233247"
+        },
+        {
+          "nama": "Putih",
+          "hex": "#f6f5f0"
+        },
+        {
+          "nama": "Khaki",
+          "hex": "#c7b293"
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "sku": "CS-043",
+      "brand": "Ochre Studio",
+      "nama": "Ochre Studio — Blus Katun Kerah Rebah",
+      "tipe": "Baju",
+      "kat": "Wanita",
+      "harga": 165000,
+      "coret": 199000,
+      "stok": 18,
+      "bahan": "Katun Poplin Adem",
+      "gambar": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Zaitun",
+          "hex": "#5a6346"
+        },
+        {
+          "nama": "Cokelat",
+          "hex": "#6e4f3a"
+        },
+        {
+          "nama": "Abu Tua",
+          "hex": "#3b3e42"
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "sku": "CS-044",
+      "brand": "Orchard Wear",
+      "nama": "Orchard Wear — Celana Chino Potongan Lurus",
+      "tipe": "Celana",
+      "kat": "Pria",
+      "harga": 234000,
+      "coret": 274000,
+      "stok": 3,
+      "bahan": "Katun Twill Stretch",
+      "gambar": "https://images.unsplash.com/photo-1516762689617-e1cffcef479d?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Terracotta",
+          "hex": "#b5654d"
+        },
+        {
+          "nama": "Ivory",
+          "hex": "#f3efe6"
+        },
+        {
+          "nama": "Slate",
+          "hex": "#4d6475"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "sku": "CS-045",
+      "brand": "Pacific Loom",
+      "nama": "Pacific Loom — Kardigan Rajut Ringan",
+      "tipe": "Baju",
+      "kat": "Wanita",
+      "harga": 225000,
+      "coret": 275000,
+      "stok": 7,
+      "bahan": "Benang Rajut Ringan",
+      "gambar": "https://images.unsplash.com/photo-1552374196-1ab2a1c593e8?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Hitam",
+          "hex": "#1c1c1c"
+        },
+        {
+          "nama": "Krem",
+          "hex": "#e6dcc8"
+        },
+        {
+          "nama": "Sage",
+          "hex": "#7c9486"
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "sku": "CS-046",
+      "brand": "Pebble & Co",
+      "nama": "Pebble & Co — Jaket Overshirt Kanvas",
+      "tipe": "Baju",
+      "kat": "Unisex",
+      "harga": 290000,
+      "coret": 330000,
+      "stok": 11,
+      "bahan": "Kanvas Katun",
+      "gambar": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Navy",
+          "hex": "#233247"
+        },
+        {
+          "nama": "Putih",
+          "hex": "#f6f5f0"
+        },
+        {
+          "nama": "Khaki",
+          "hex": "#c7b293"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "sku": "CS-047",
+      "brand": "Pinecrest",
+      "nama": "Pinecrest — Celana Kulot Lipit Jatuh",
+      "tipe": "Celana",
+      "kat": "Wanita",
+      "harga": 205000,
+      "coret": 245000,
+      "stok": 15,
+      "bahan": "Kain Jatuh Lembut",
+      "gambar": "https://images.unsplash.com/photo-1562157873-818bc0726f68?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Zaitun",
+          "hex": "#5a6346"
+        },
+        {
+          "nama": "Cokelat",
+          "hex": "#6e4f3a"
+        },
+        {
+          "nama": "Abu Tua",
+          "hex": "#3b3e42"
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "sku": "CS-048",
+      "brand": "Prairie Goods",
+      "nama": "Prairie Goods — Kaos Polo Rajut Harian",
+      "tipe": "Baju",
+      "kat": "Pria",
+      "harga": 184000,
+      "coret": 214000,
+      "stok": 19,
+      "bahan": "Katun Rajut Pique",
+      "gambar": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Terracotta",
+          "hex": "#b5654d"
+        },
+        {
+          "nama": "Ivory",
+          "hex": "#f3efe6"
+        },
+        {
+          "nama": "Slate",
+          "hex": "#4d6475"
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "sku": "CS-049",
+      "brand": "Ridgeway",
+      "nama": "Ridgeway — Kemeja Oxford Kerah Kancing",
+      "tipe": "Baju",
+      "kat": "Pria",
+      "harga": 199000,
+      "coret": 245000,
+      "stok": 4,
+      "bahan": "Katun Oxford Tebal",
+      "gambar": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Hitam",
+          "hex": "#1c1c1c"
+        },
+        {
+          "nama": "Krem",
+          "hex": "#e6dcc8"
+        },
+        {
+          "nama": "Sage",
+          "hex": "#7c9486"
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "sku": "CS-050",
+      "brand": "Riverbank Co",
+      "nama": "Riverbank Co — Hoodie Fleece Oversize",
+      "tipe": "Baju",
+      "kat": "Unisex",
+      "harga": 254000,
+      "coret": 304000,
+      "stok": 8,
+      "bahan": "Cotton Fleece 330gsm",
+      "gambar": "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Navy",
+          "hex": "#233247"
+        },
+        {
+          "nama": "Putih",
+          "hex": "#f6f5f0"
+        },
+        {
+          "nama": "Khaki",
+          "hex": "#c7b293"
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "sku": "CS-051",
+      "brand": "Sandstone Lab",
+      "nama": "Sandstone Lab — Tunik Linen Lengan Serut",
+      "tipe": "Baju",
+      "kat": "Wanita",
+      "harga": 189000,
+      "coret": 229000,
+      "stok": 12,
+      "bahan": "Linen Rami Halus",
+      "gambar": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Zaitun",
+          "hex": "#5a6346"
+        },
+        {
+          "nama": "Cokelat",
+          "hex": "#6e4f3a"
+        },
+        {
+          "nama": "Abu Tua",
+          "hex": "#3b3e42"
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "sku": "CS-052",
+      "brand": "Sequoia Wear",
+      "nama": "Sequoia Wear — Celana Kargo Saku Samping",
+      "tipe": "Celana",
+      "kat": "Unisex",
+      "harga": 254000,
+      "coret": 304000,
+      "stok": 16,
+      "bahan": "Ripstop Katun Kuat",
+      "gambar": "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Terracotta",
+          "hex": "#b5654d"
+        },
+        {
+          "nama": "Ivory",
+          "hex": "#f3efe6"
+        },
+        {
+          "nama": "Slate",
+          "hex": "#4d6475"
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "sku": "CS-053",
+      "brand": "Solstice Co",
+      "nama": "Solstice Co — Kemeja Flanel Kotak Kasual",
+      "tipe": "Baju",
+      "kat": "Pria",
+      "harga": 195000,
+      "coret": 235000,
+      "stok": 20,
+      "bahan": "Flanel Katun Lembut",
+      "gambar": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Hitam",
+          "hex": "#1c1c1c"
+        },
+        {
+          "nama": "Krem",
+          "hex": "#e6dcc8"
+        },
+        {
+          "nama": "Sage",
+          "hex": "#7c9486"
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "sku": "CS-054",
+      "brand": "Summit Thread",
+      "nama": "Summit Thread — Kaos Graphic Print Harian",
+      "tipe": "Baju",
+      "kat": "Unisex",
+      "harga": 154000,
+      "coret": 184000,
+      "stok": 5,
+      "bahan": "Katun Combed 24s",
+      "gambar": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Navy",
+          "hex": "#233247"
+        },
+        {
+          "nama": "Putih",
+          "hex": "#f6f5f0"
+        },
+        {
+          "nama": "Khaki",
+          "hex": "#c7b293"
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "sku": "CS-055",
+      "brand": "Timberline",
+      "nama": "Timberline — Celana Bahan Kantor Slim Fit",
+      "tipe": "Celana",
+      "kat": "Pria",
+      "harga": 219000,
+      "coret": 259000,
+      "stok": 9,
+      "bahan": "Poly-Viscose Anti Kusut",
+      "gambar": "https://images.unsplash.com/photo-1562157873-818bc0726f68?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Zaitun",
+          "hex": "#5a6346"
+        },
+        {
+          "nama": "Cokelat",
+          "hex": "#6e4f3a"
+        },
+        {
+          "nama": "Abu Tua",
+          "hex": "#3b3e42"
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "sku": "CS-056",
+      "brand": "Umber Goods",
+      "nama": "Umber Goods — Celana Jogger Katun Santai",
+      "tipe": "Celana",
+      "kat": "Unisex",
+      "harga": 174000,
+      "coret": 210000,
+      "stok": 13,
+      "bahan": "Baby Terry Adem",
+      "gambar": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Terracotta",
+          "hex": "#b5654d"
+        },
+        {
+          "nama": "Ivory",
+          "hex": "#f3efe6"
+        },
+        {
+          "nama": "Slate",
+          "hex": "#4d6475"
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "sku": "CS-057",
+      "brand": "Vale Studio",
+      "nama": "Vale Studio — Kemeja Koko Bordir Minimalis",
+      "tipe": "Baju",
+      "kat": "Pria",
+      "harga": 205000,
+      "coret": 245000,
+      "stok": 17,
+      "bahan": "Katun Toyobo",
+      "gambar": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Hitam",
+          "hex": "#1c1c1c"
+        },
+        {
+          "nama": "Krem",
+          "hex": "#e6dcc8"
+        },
+        {
+          "nama": "Sage",
+          "hex": "#7c9486"
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "sku": "CS-058",
+      "brand": "Vesper Loom",
+      "nama": "Vesper Loom — Celana Wide Leg Pinggang Karet",
+      "tipe": "Celana",
+      "kat": "Wanita",
+      "harga": 204000,
+      "coret": 244000,
+      "stok": 2,
+      "bahan": "Woven Linen Blend",
+      "gambar": "https://images.unsplash.com/photo-1586790170083-2f9ceadc732d?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Navy",
+          "hex": "#233247"
+        },
+        {
+          "nama": "Putih",
+          "hex": "#f6f5f0"
+        },
+        {
+          "nama": "Khaki",
+          "hex": "#c7b293"
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "sku": "CS-059",
+      "brand": "Vista Wear",
+      "nama": "Vista Wear — Jaket Coach Parasut Ringan",
+      "tipe": "Baju",
+      "kat": "Unisex",
+      "harga": 279000,
+      "coret": 329000,
+      "stok": 6,
+      "bahan": "Taslan Windbreaker",
+      "gambar": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Zaitun",
+          "hex": "#5a6346"
+        },
+        {
+          "nama": "Cokelat",
+          "hex": "#6e4f3a"
+        },
+        {
+          "nama": "Abu Tua",
+          "hex": "#3b3e42"
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "sku": "CS-060",
+      "brand": "Waverly Co",
+      "nama": "Waverly Co — Celana Denim Straight Klasik",
+      "tipe": "Celana",
+      "kat": "Unisex",
+      "harga": 270000,
+      "coret": 320000,
+      "stok": 10,
+      "bahan": "Denim 12oz Raw",
+      "gambar": "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Terracotta",
+          "hex": "#b5654d"
+        },
+        {
+          "nama": "Ivory",
+          "hex": "#f3efe6"
+        },
+        {
+          "nama": "Slate",
+          "hex": "#4d6475"
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "sku": "CS-061",
+      "brand": "Willow & Co",
+      "nama": "Willow & Co — Kemeja Linen Lengan Panjang",
+      "tipe": "Baju",
+      "kat": "Pria",
+      "harga": 189000,
+      "coret": 239000,
+      "stok": 14,
+      "bahan": "55% Linen, 45% Katun",
+      "gambar": "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Hitam",
+          "hex": "#1c1c1c"
+        },
+        {
+          "nama": "Krem",
+          "hex": "#e6dcc8"
+        },
+        {
+          "nama": "Sage",
+          "hex": "#7c9486"
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "sku": "CS-062",
+      "brand": "Windward Lab",
+      "nama": "Windward Lab — Kaos Katun Heavyweight",
+      "tipe": "Baju",
+      "kat": "Unisex",
+      "harga": 124000,
+      "coret": 150000,
+      "stok": 18,
+      "bahan": "100% Katun Combed 20s",
+      "gambar": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Navy",
+          "hex": "#233247"
+        },
+        {
+          "nama": "Putih",
+          "hex": "#f6f5f0"
+        },
+        {
+          "nama": "Khaki",
+          "hex": "#c7b293"
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "sku": "CS-063",
+      "brand": "Woodland Thread",
+      "nama": "Woodland Thread — Blus Katun Kerah Rebah",
+      "tipe": "Baju",
+      "kat": "Wanita",
+      "harga": 175000,
+      "coret": 209000,
+      "stok": 3,
+      "bahan": "Katun Poplin Adem",
+      "gambar": "https://images.unsplash.com/photo-1578587018452-892bacefd3f2?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Zaitun",
+          "hex": "#5a6346"
+        },
+        {
+          "nama": "Cokelat",
+          "hex": "#6e4f3a"
+        },
+        {
+          "nama": "Abu Tua",
+          "hex": "#3b3e42"
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "sku": "CS-064",
+      "brand": "Zephyr Mode",
+      "nama": "Zephyr Mode — Celana Chino Potongan Lurus",
+      "tipe": "Celana",
+      "kat": "Pria",
+      "harga": 244000,
+      "coret": 284000,
+      "stok": 7,
+      "bahan": "Katun Twill Stretch",
+      "gambar": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Terracotta",
+          "hex": "#b5654d"
+        },
+        {
+          "nama": "Ivory",
+          "hex": "#f3efe6"
+        },
+        {
+          "nama": "Slate",
+          "hex": "#4d6475"
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "sku": "CS-065",
+      "brand": "Alderbrook",
+      "nama": "Alderbrook — Kardigan Rajut Ringan",
+      "tipe": "Baju",
+      "kat": "Wanita",
+      "harga": 235000,
+      "coret": 285000,
+      "stok": 11,
+      "bahan": "Benang Rajut Ringan",
+      "gambar": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Hitam",
+          "hex": "#1c1c1c"
+        },
+        {
+          "nama": "Krem",
+          "hex": "#e6dcc8"
+        },
+        {
+          "nama": "Sage",
+          "hex": "#7c9486"
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "sku": "CS-066",
+      "brand": "Brindle Goods",
+      "nama": "Brindle Goods — Jaket Overshirt Kanvas",
+      "tipe": "Baju",
+      "kat": "Unisex",
+      "harga": 300000,
+      "coret": 340000,
+      "stok": 15,
+      "bahan": "Kanvas Katun",
+      "gambar": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Navy",
+          "hex": "#233247"
+        },
+        {
+          "nama": "Putih",
+          "hex": "#f6f5f0"
+        },
+        {
+          "nama": "Khaki",
+          "hex": "#c7b293"
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "sku": "CS-067",
+      "brand": "Clover Loom",
+      "nama": "Clover Loom — Celana Kulot Lipit Jatuh",
+      "tipe": "Celana",
+      "kat": "Wanita",
+      "harga": 185000,
+      "coret": 225000,
+      "stok": 19,
+      "bahan": "Kain Jatuh Lembut",
+      "gambar": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Zaitun",
+          "hex": "#5a6346"
+        },
+        {
+          "nama": "Cokelat",
+          "hex": "#6e4f3a"
+        },
+        {
+          "nama": "Abu Tua",
+          "hex": "#3b3e42"
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "sku": "CS-068",
+      "brand": "Driftwood Co",
+      "nama": "Driftwood Co — Kaos Polo Rajut Harian",
+      "tipe": "Baju",
+      "kat": "Pria",
+      "harga": 164000,
+      "coret": 194000,
+      "stok": 4,
+      "bahan": "Katun Rajut Pique",
+      "gambar": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Terracotta",
+          "hex": "#b5654d"
+        },
+        {
+          "nama": "Ivory",
+          "hex": "#f3efe6"
+        },
+        {
+          "nama": "Slate",
+          "hex": "#4d6475"
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "sku": "CS-069",
+      "brand": "Fallow Wear",
+      "nama": "Fallow Wear — Kemeja Oxford Kerah Kancing",
+      "tipe": "Baju",
+      "kat": "Pria",
+      "harga": 209000,
+      "coret": 255000,
+      "stok": 8,
+      "bahan": "Katun Oxford Tebal",
+      "gambar": "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Hitam",
+          "hex": "#1c1c1c"
+        },
+        {
+          "nama": "Krem",
+          "hex": "#e6dcc8"
+        },
+        {
+          "nama": "Sage",
+          "hex": "#7c9486"
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "sku": "CS-070",
+      "brand": "Hawthorne Lab",
+      "nama": "Hawthorne Lab — Hoodie Fleece Oversize",
+      "tipe": "Baju",
+      "kat": "Unisex",
+      "harga": 264000,
+      "coret": 314000,
+      "stok": 12,
+      "bahan": "Cotton Fleece 330gsm",
+      "gambar": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Navy",
+          "hex": "#233247"
+        },
+        {
+          "nama": "Putih",
+          "hex": "#f6f5f0"
+        },
+        {
+          "nama": "Khaki",
+          "hex": "#c7b293"
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "sku": "CS-071",
+      "brand": "Kestrel & Co",
+      "nama": "Kestrel & Co — Tunik Linen Lengan Serut",
+      "tipe": "Baju",
+      "kat": "Wanita",
+      "harga": 199000,
+      "coret": 239000,
+      "stok": 16,
+      "bahan": "Linen Rami Halus",
+      "gambar": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Zaitun",
+          "hex": "#5a6346"
+        },
+        {
+          "nama": "Cokelat",
+          "hex": "#6e4f3a"
+        },
+        {
+          "nama": "Abu Tua",
+          "hex": "#3b3e42"
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "sku": "CS-072",
+      "brand": "Linden Studio",
+      "nama": "Linden Studio — Celana Kargo Saku Samping",
+      "tipe": "Celana",
+      "kat": "Unisex",
+      "harga": 264000,
+      "coret": 314000,
+      "stok": 20,
+      "bahan": "Ripstop Katun Kuat",
+      "gambar": "https://images.unsplash.com/photo-1564257631407-4deb25f9c8e7?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Terracotta",
+          "hex": "#b5654d"
+        },
+        {
+          "nama": "Ivory",
+          "hex": "#f3efe6"
+        },
+        {
+          "nama": "Slate",
+          "hex": "#4d6475"
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "sku": "CS-073",
+      "brand": "Marigold Thread",
+      "nama": "Marigold Thread — Kemeja Flanel Kotak Kasual",
+      "tipe": "Baju",
+      "kat": "Pria",
+      "harga": 175000,
+      "coret": 215000,
+      "stok": 5,
+      "bahan": "Flanel Katun Lembut",
+      "gambar": "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Hitam",
+          "hex": "#1c1c1c"
+        },
+        {
+          "nama": "Krem",
+          "hex": "#e6dcc8"
+        },
+        {
+          "nama": "Sage",
+          "hex": "#7c9486"
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "sku": "CS-074",
+      "brand": "Rowan Apparel",
+      "nama": "Rowan Apparel — Kaos Graphic Print Harian",
+      "tipe": "Baju",
+      "kat": "Unisex",
+      "harga": 134000,
+      "coret": 164000,
+      "stok": 9,
+      "bahan": "Katun Combed 24s",
+      "gambar": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Navy",
+          "hex": "#233247"
+        },
+        {
+          "nama": "Putih",
+          "hex": "#f6f5f0"
+        },
+        {
+          "nama": "Khaki",
+          "hex": "#c7b293"
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "sku": "CS-075",
+      "brand": "Sable Loom",
+      "nama": "Sable Loom — Celana Bahan Kantor Slim Fit",
+      "tipe": "Celana",
+      "kat": "Pria",
+      "harga": 229000,
+      "coret": 269000,
+      "stok": 13,
+      "bahan": "Poly-Viscose Anti Kusut",
+      "gambar": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Zaitun",
+          "hex": "#5a6346"
+        },
+        {
+          "nama": "Cokelat",
+          "hex": "#6e4f3a"
+        },
+        {
+          "nama": "Abu Tua",
+          "hex": "#3b3e42"
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "sku": "CS-076",
+      "brand": "Tamarack Co",
+      "nama": "Tamarack Co — Celana Jogger Katun Santai",
+      "tipe": "Celana",
+      "kat": "Unisex",
+      "harga": 184000,
+      "coret": 220000,
+      "stok": 17,
+      "bahan": "Baby Terry Adem",
+      "gambar": "https://images.unsplash.com/photo-1552374196-1ab2a1c593e8?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Terracotta",
+          "hex": "#b5654d"
+        },
+        {
+          "nama": "Ivory",
+          "hex": "#f3efe6"
+        },
+        {
+          "nama": "Slate",
+          "hex": "#4d6475"
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "sku": "CS-077",
+      "brand": "Thistle Goods",
+      "nama": "Thistle Goods — Kemeja Koko Bordir Minimalis",
+      "tipe": "Baju",
+      "kat": "Pria",
+      "harga": 215000,
+      "coret": 255000,
+      "stok": 2,
+      "bahan": "Katun Toyobo",
+      "gambar": "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Hitam",
+          "hex": "#1c1c1c"
+        },
+        {
+          "nama": "Krem",
+          "hex": "#e6dcc8"
+        },
+        {
+          "nama": "Sage",
+          "hex": "#7c9486"
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "sku": "CS-078",
+      "brand": "Verdant Lab",
+      "nama": "Verdant Lab — Celana Wide Leg Pinggang Karet",
+      "tipe": "Celana",
+      "kat": "Wanita",
+      "harga": 214000,
+      "coret": 254000,
+      "stok": 6,
+      "bahan": "Woven Linen Blend",
+      "gambar": "https://images.unsplash.com/photo-1517438476312-10d79c077509?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Navy",
+          "hex": "#233247"
+        },
+        {
+          "nama": "Putih",
+          "hex": "#f6f5f0"
+        },
+        {
+          "nama": "Khaki",
+          "hex": "#c7b293"
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "sku": "CS-079",
+      "brand": "Wren & Reed",
+      "nama": "Wren & Reed — Jaket Coach Parasut Ringan",
+      "tipe": "Baju",
+      "kat": "Unisex",
+      "harga": 259000,
+      "coret": 309000,
+      "stok": 10,
+      "bahan": "Taslan Windbreaker",
+      "gambar": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Zaitun",
+          "hex": "#5a6346"
+        },
+        {
+          "nama": "Cokelat",
+          "hex": "#6e4f3a"
+        },
+        {
+          "nama": "Abu Tua",
+          "hex": "#3b3e42"
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "sku": "CS-080",
+      "brand": "Yarrow Wear",
+      "nama": "Yarrow Wear — Celana Denim Straight Klasik",
+      "tipe": "Celana",
+      "kat": "Unisex",
+      "harga": 250000,
+      "coret": 300000,
+      "stok": 14,
+      "bahan": "Denim 12oz Raw",
+      "gambar": "https://images.unsplash.com/photo-1564257631407-4deb25f9c8e7?auto=format&fit=crop&w=800&q=80",
+      "warna": [
+        {
+          "nama": "Terracotta",
+          "hex": "#b5654d"
+        },
+        {
+          "nama": "Ivory",
+          "hex": "#f3efe6"
+        },
+        {
+          "nama": "Slate",
+          "hex": "#4d6475"
+        }
+      ]
+    }
+  ],
+  "keranjang": [],
+  "favorit": [],
+  "voucherAktif": "",
+  "profilPembeli": {
+    "nama": "",
+    "telepon": "",
+    "kota": "",
+    "kodepos": "",
+    "alamat": ""
+  },
+  "ulasan": [
+    {
+      "id": "ULS-1",
+      "produkId": 1,
+      "nama": "Dika",
+      "rating": 5,
+      "komentar": "Bahannya adem dan jatuh rapi dipakai seharian.",
+      "tanggal": "2026-11-20"
+    }
+  ],
+  "pesanan": []
+}

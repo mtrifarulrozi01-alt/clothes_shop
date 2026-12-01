@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Checkout & Database — clothes_shop</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link href="css/style.css" rel="stylesheet" />
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-toko sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">clothes_<span>shop</span></a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navUtama" aria-controls="navUtama" aria-expanded="false" aria-label="Buka menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navUtama">
+        <ul class="navbar-nav mx-auto gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="index.html#koleksi">Koleksi (80)</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#keunggulan">Keunggulan</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#tentang">Tentang</a></li>
+        </ul>
+        <a class="btn btn-keranjang" href="keranjang.html">
+          <i class="bi-bag"></i>
+          <span>Keranjang</span>
+          <span class="badge-jumlah" data-badge-keranjang>0</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="py-5">
+    <div class="container">
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+        <h1 class="h3 fw-bold mb-0">Keranjang & Checkout — clothes_shop</h1>
+        <span class="small text-muted"><i class="bi-database me-1"></i>Database Lokal Aktif</span>
+      </div>
+
+      <div id="keranjang-kosong" class="text-center py-5 d-none">
+        <i class="bi-bag-x fs-1 text-muted d-block mb-3"></i>
+        <h2 class="h5 fw-bold">Keranjangmu masih kosong</h2>
+        <p class="text-muted mb-4">Pilih baju atau celana favoritmu di katalog terlebih dahulu.</p>
+        <a href="index.html#koleksi" class="btn btn-toko px-4">Mulai Belanja</a>
+      </div>
+
+      <div id="isi-keranjang" class="row g-4 d-none">
+        <div class="col-lg-7">
+          <div class="kotak-ringkasan mb-3">
+            <div class="d-flex justify-content-between align-items-center pb-2 mb-3 border-bottom">
+              <span class="fw-semibold small">Daftar Produk Dipesan</span>
+              <button type="button" class="btn btn-link text-danger p-0 small text-decoration-none" id="kosongkan">Kosongkan keranjang</button>
+            </div>
+            <div id="daftar-keranjang"></div>
+          </div>
+
+          <div class="kotak-ringkasan">
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+              <h2 class="h6 fw-bold mb-0"><i class="bi-geo-alt me-1"></i>Data Pengiriman & Pembayaran</h2>
+              <span class="badge bg-light text-dark border" id="info-profil-tersimpan">Profil tersimpan di DB</span>
+            </div>
+            <form id="form-pesan" class="d-grid gap-3">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="nama" class="form-label small fw-semibold">Nama Penerima *</label>
+                  <input type="text" class="form-control" id="nama" required placeholder="Contoh: Andi Pratama" />
+                </div>
+                <div class="col-md-6">
+                  <label for="telepon" class="form-label small fw-semibold">No. HP / WhatsApp *</label>
+                  <input type="tel" class="form-control" id="telepon" required placeholder="Contoh: 081234567890" />
+                </div>
+              </div>
+
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="kota" class="form-label small fw-semibold">Kota / Kabupaten *</label>
+                  <input type="text" class="form-control" id="kota" required placeholder="Contoh: Bandung" />
+                </div>
+                <div class="col-md-6">
+                  <label for="kodepos" class="form-label small fw-semibold">Kode Pos *</label>
+                  <input type="text" class="form-control" id="kodepos" required placeholder="Contoh: 40115" maxlength="6" />
+                </div>
+              </div>
+
+              <div>
+                <label for="alamat" class="form-label small fw-semibold">Alamat Lengkap *</label>
+                <textarea class="form-control" id="alamat" rows="2" required placeholder="Jalan, nomor rumah, RT/RW, kelurahan, kecamatan"></textarea>
+              </div>
+
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="kurir" class="form-label small fw-semibold">Layanan Pengiriman *</label>
+                  <select class="form-select" id="kurir"></select>
+                  <div id="info-kurir" class="form-text"></div>
+                </div>
+                <div class="col-md-6">
+                  <label for="metode" class="form-label small fw-semibold">Metode Pembayaran *</label>
+                  <select class="form-select" id="metode"></select>
+                  <div id="info-bayar" class="form-text"></div>
+                </div>
+              </div>
+
+              <div>
+                <label for="catatan" class="form-label small fw-semibold">Catatan Tambahan <span class="text-muted fw-normal">(opsional)</span></label>
+                <input type="text" class="form-control" id="catatan" placeholder="Contoh: Kirim sore / bungkus rapi" />
+              </div>
+
+              <div class="d-flex flex-wrap gap-2 pt-2">
+                <button type="submit" class="btn btn-toko btn-lg flex-grow-1">
+                  <i class="bi-bag-check me-2"></i>Buat Pesanan Sekarang
+                </button>
+                <button type="button" class="btn btn-outline-toko btn-lg" id="btn-checkout-wa">
+                  <i class="bi-whatsapp me-2"></i>Order via WA
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <div class="mt-3 small">
+            <a href="index.html#koleksi" class="text-decoration-none text-muted"><i class="bi-arrow-left me-1"></i>Lanjut belanja produk lain</a>
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="kotak-ringkasan sticky-top" style="top: 5rem;">
+            <h2 class="h6 fw-bold mb-3">Ringkasan Pembayaran</h2>
+            <div class="d-flex justify-content-between small mb-2">
+              <span class="text-muted">Total barang</span>
+              <span id="jumlah-item">0 pcs</span>
+            </div>
+            <div class="d-flex justify-content-between small mb-2">
+              <span class="text-muted">Subtotal produk</span>
+              <span id="subtotal">Rp0</span>
+            </div>
+            <div id="baris-bundling" class="d-flex justify-content-between small mb-2 text-success d-none">
+              <span>Hemat Bundle (2+ pcs)</span>
+              <span id="potongan-bundle">-Rp0</span>
+            </div>
+            <div id="baris-voucher" class="d-flex justify-content-between small mb-2 text-success d-none">
+              <span id="label-voucher">Voucher</span>
+              <span id="potongan-voucher">-Rp0</span>
+            </div>
+            <div class="d-flex justify-content-between small mb-2">
+              <span class="text-muted">Ongkos kirim</span>
+              <span id="ongkir">Rp0</span>
+            </div>
+            <div class="d-flex justify-content-between small mb-2">
+              <span class="text-muted">Biaya layanan</span>
+              <span>Rp1.000</span>
+            </div>
+            <div id="info-ongkir" class="small text-muted bg-light rounded-2 p-2 mb-3"></div>
+
+            <div class="mb-3">
+              <label for="input-voucher" class="form-label small fw-semibold mb-1">Kode Voucher <span class="text-muted fw-normal">(HEMAT10 / ONGKIRFREE)</span></label>
+              <div class="input-group input-group-sm">
+                <input type="text" class="form-control text-uppercase" id="input-voucher" placeholder="Masukkan kode voucher" />
+                <button type="button" class="btn btn-outline-toko" id="btn-pakai-voucher">Pakai</button>
+              </div>
+              <div id="pesan-voucher" class="form-text"></div>
+            </div>
+
+            <hr />
+            <div class="d-flex justify-content-between align-items-center fw-bold">
+              <span>Total Tagihan</span>
+              <span id="total" class="fs-4 text-success">Rp0</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <section id="bagian-riwayat" class="mt-5 pt-4 border-top d-none">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <h2 class="h6 fw-bold mb-0"><i class="bi-receipt me-1"></i>Riwayat Pesanan (Tabel `pesanan`)</h2>
+          <button type="button" class="btn btn-link text-muted p-0 small text-decoration-none" id="hapus-riwayat">Hapus riwayat</button>
+        </div>
+        <div id="daftar-riwayat" class="d-grid gap-3"></div>
+      </section>
+
+      <section class="mt-5 pt-4 border-top">
+        <div class="kotak-ringkasan">
+          <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+            <div>
+              <h2 class="h6 fw-bold mb-1"><i class="bi-hdd-stack me-1"></i>Database `clothes_shop_db_v4`</h2>
+              <p class="small text-muted mb-0" id="statistik-db">Memuat statistik database...</p>
+            </div>
+            <div class="d-flex flex-wrap gap-2">
+              <button type="button" class="btn btn-outline-toko btn-sm" id="btn-export-db">
+                <i class="bi-download me-1"></i>Export JSON
+              </button>
+              <label class="btn btn-outline-toko btn-sm mb-0" style="cursor:pointer;">
+                <i class="bi-upload me-1"></i>Import JSON
+                <input type="file" id="input-import-db" accept="application/json" class="d-none" />
+              </label>
+              <button type="button" class="btn btn-outline-danger btn-sm" id="btn-reset-db">
+                <i class="bi-arrow-counterclockwise me-1"></i>Reset DB
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div class="modal fade" id="modalCheckout" tabindex="-1" aria-labelledby="modalCheckoutLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content border-0 rounded-4">
+        <div class="modal-header border-bottom">
+          <div>
+            <span class="badge bg-success-subtle text-success mb-1">Pesanan Tersimpan di Database</span>
+            <h5 class="modal-title fw-bold" id="modalCheckoutLabel">Invoice clothes_shop</h5>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+        </div>
+        <div class="modal-body" id="isi-invoice"></div>
+        <div class="modal-footer border-top justify-content-between flex-wrap gap-2">
+          <div class="d-flex flex-wrap gap-2">
+            <button type="button" class="btn btn-outline-toko" id="btn-salin-invoice">
+              <i class="bi-clipboard me-1"></i>Salin Invoice
+            </button>
+            <button type="button" class="btn btn-outline-toko" id="btn-konfirmasi-bayar">
+              <i class="bi-check2-circle me-1"></i>Tandai Sudah Bayar
+            </button>
+          </div>
+          <div class="d-flex gap-2">
+            <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-toko" id="link-wa-invoice">
+              <i class="bi-whatsapp me-1"></i>Kirim ke WA
+            </a>
+            <button type="button" class="btn btn-light" data-bs-dismiss="modal">Selesai</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer-toko">
+    <div class="container">
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 small">
+        <span>© <span id="tahun">2026</span> clothes_shop</span>
+        <span>Database clothes_shop_db_v4</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
